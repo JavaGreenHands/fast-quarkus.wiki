@@ -1,0 +1,1 @@
+详情访问：https://javagreenhands.github.io/fast-quarkus-site/
